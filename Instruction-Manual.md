@@ -1,4 +1,4 @@
-*"Manuel, Relay instructions!"
+*"Manuel, Relay instructions!"*
 
 The following are instructions for playing the Blogue tech demo.
 
