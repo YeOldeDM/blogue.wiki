@@ -18,7 +18,7 @@ On occasion, the dungeon generator will fail and cause a chain-reaction of fail.
 Open the 'blogue-master.blend' file in your copy of Blender. Hopefully, all is set up and ready for you to play right away. Either hit the P key with the mouse pointer in the central 3D view, or click the Standalone Player "Play" button on the right panel.
 For best results, your game should start in the 'Main Menu' scene (the scene selector is found on the top of the screen). Starting in any other scene can cause things to break.
 
-While in the menu screens, you can hit ESC to quit the game to your desktop. While in the main dungeon screen, you can use the Backspace key to do the same (a fall-back in case normal exiting to the menu is not working).
+While in the menu screens, you can hit ESC to quit the game to your desktop. While in the main dungeon screen, you can use the Backslash "\" key to do the same (a fall-back 'kick to the desktop' in case normal exiting to the menu is not working).
 
 Hit F1 while in the dungeon to take a screenshot. It will timestamp it and put it in the game folder as a png. Helpful if you want to document bugs/glitches/errors ;D
 
