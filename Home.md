@@ -1,11 +1,13 @@
-Welcome to the blogue wiki!
+Welcome to the blogue wiki!   
 
-This space will act as a sort of working design document.
+This space will act as a sort of working design document.   
 
-[[Instruction Manual|Instruction Manual]]: Install & Play!
+[[Instruction Manual|Instruction Manual]]: Install & Play!   
 
-[[Design Guide|Design Guide]]: Design standards guide
+[[API|API]]: Documentation on Blogue-specific functions and scripts   
+
+[[Design Guide|Design Guide]]: Design standards guide   
 
 
-Thoughts/Articles/Self-Discussion
+Thoughts/Articles/Self-Discussion   
 [[Inspirations | inspirations]]
